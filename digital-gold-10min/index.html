@@ -1,0 +1,204 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="10-минутная интерактивная выжимка книги Натаниэля Поппера «Цифровое золото»: люди, идеи, механика и риски раннего биткоина.">
+  <meta name="theme-color" content="#090b10">
+  <title>Цифровое золото — суть за 10 минут</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="progress" aria-hidden="true"><span id="readingProgress"></span></div>
+  <header class="topbar">
+    <a class="brand" href="#start" aria-label="В начало">
+      <span class="brand-mark">₿</span>
+      <span>Цифровое золото <small>за 10 минут</small></span>
+    </a>
+    <nav aria-label="Разделы">
+      <a href="#essence">Суть</a><a href="#timeline">История</a><a href="#people">Люди</a><a href="#mechanics">Как работает</a><a href="#verdict">Итог</a>
+    </nav>
+    <button class="icon-button" id="themeButton" type="button" aria-label="Переключить тему">◐</button>
+  </header>
+
+  <main>
+    <section class="hero" id="start">
+      <div class="hero-copy">
+        <p class="eyebrow">Натаниэль Поппер · 2015 · история раннего Bitcoin</p>
+        <h1>Как идея без хозяина<br>стала <em>цифровым золотом</em></h1>
+        <p class="lead">Это не книга о том, как разбогатеть. Это история о том, как шифропанки, программисты, предприниматели, спекулянты и преступники проверяли одну дерзкую мысль: <strong>может ли интернет иметь собственные деньги — без банка в центре?</strong></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#essence">Начать 10 минут</a>
+          <button class="button ghost" id="quickMode" type="button">⚡ Режим 3 минуты</button>
+        </div>
+        <p class="time-note"><span id="timeEstimate">≈ 10 минут</span> · без подготовки · ключевые факты, а не пересказ по главам</p>
+      </div>
+      <div class="hero-visual" aria-label="Схема: идея, код, люди и риск образуют сеть Bitcoin">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="coin"><span>₿</span><small>нет центра</small></div>
+        <span class="mystery">код</span><span class="idea">идея</span><span class="people-dot">люди</span><span class="risk-dot">риск</span>
+      </div>
+    </section>
+
+    <section class="section" id="essence" data-long>
+      <div class="section-head"><span>01</span><div><p class="kicker">Главная мысль</p><h2>Bitcoin вырос не из цены. Он вырос из недоверия.</h2></div></div>
+      <div class="thesis-grid">
+        <article class="thesis-card"><b>Проблема</b><h3>Кому доверять деньги?</h3><p>Обычные электронные деньги требуют посредника: банк хранит учёт, подтверждает перевод и может его остановить.</p></article>
+        <article class="thesis-card accent"><b>Ответ Bitcoin</b><h3>Доверять правилам сети</h3><p>Общий публичный реестр, цифровые подписи и соревнование вычислительной мощности заменяют единого контролёра.</p></article>
+        <article class="thesis-card"><b>Но цена ответа</b><h3>Ты сам отвечаешь за ключ</h3><p>Нет банка — нет и службы возврата. Потерял ключ, доверился слабой бирже или ошибся адресом — спасать некому.</p></article>
+      </div>
+
+      <div class="one-line">
+        <span>В одной строке</span>
+        <p><strong>Поппер показывает:</strong> технология стала деньгами только тогда, когда вокруг неё выросло человеческое доверие — сообщества, рынки, мифы и инфраструктура.</p>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="timeline">
+      <div class="section-head"><span>02</span><div><p class="kicker">История книги</p><h2>Шесть лет: от письма до мировой сенсации</h2><p>Нажимай годы — увидишь, что именно меняло роль Bitcoin.</p></div></div>
+      <div class="timeline-shell">
+        <div class="timeline-years" role="tablist" aria-label="Хронология Bitcoin">
+          <button class="year active" role="tab" aria-selected="true" data-year="2008">2008</button>
+          <button class="year" role="tab" aria-selected="false" data-year="2009">2009</button>
+          <button class="year" role="tab" aria-selected="false" data-year="2010">2010</button>
+          <button class="year" role="tab" aria-selected="false" data-year="2011">2011</button>
+          <button class="year" role="tab" aria-selected="false" data-year="2013">2013</button>
+          <button class="year" role="tab" aria-selected="false" data-year="2014">2014</button>
+        </div>
+        <article class="event-card" aria-live="polite">
+          <div class="event-year" id="eventYear">2008</div>
+          <div><p class="event-label" id="eventLabel">РОЖДЕНИЕ ИДЕИ</p><h3 id="eventTitle">Белая книга Сатоши</h3><p id="eventText">31 октября появляется описание «одноранговой электронной денежной системы». Главный трюк: решить проблему двойной траты без центрального банка.</p><p class="event-meaning" id="eventMeaning"><b>Смысл:</b> впервые собраны вместе уже известные технологии так, что они работают как деньги без единого хозяина.</p></div>
+        </article>
+      </div>
+
+      <div class="arc">
+        <div><span>1</span><b>Эксперимент</b><small>«Это вообще работает?»</small></div>
+        <i>→</i><div><span>2</span><b>Деньги</b><small>«За это можно купить пиццу»</small></div>
+        <i>→</i><div><span>3</span><b>Рынок</b><small>«У этого появилась цена»</small></div>
+        <i>→</i><div><span>4</span><b>Институт</b><small>«Это уже нельзя игнорировать»</small></div>
+      </div>
+    </section>
+
+    <section class="section" id="people" data-long>
+      <div class="section-head"><span>03</span><div><p class="kicker">Не технология, а герои</p><h2>Кто превращал код в движение</h2><p>Книга устроена как хроника людей. Выбери персонажа — и увидишь его роль.</p></div></div>
+      <div class="people-layout">
+        <div class="people-map" role="list" aria-label="Ключевые участники">
+          <button class="person active" data-person="satoshi"><span>?</span><b>Сатоши</b><small>архитектор</small></button>
+          <button class="person" data-person="finney"><span>HF</span><b>Хэл Финни</b><small>первый соратник</small></button>
+          <button class="person" data-person="andresen"><span>GA</span><b>Гэвин Андресен</b><small>продолжатель</small></button>
+          <button class="person" data-person="ulbricht"><span>RU</span><b>Росс Ульбрихт</b><small>тёмный рынок</small></button>
+          <button class="person" data-person="casares"><span>WC</span><b>Венсес Касарес</b><small>евангелист</small></button>
+          <button class="person" data-person="karpeles"><span>MK</span><b>Марк Карпелес</b><small>хрупкая биржа</small></button>
+          <div class="map-core">Bitcoin<br><small>идея + сеть</small></div>
+        </div>
+        <article class="person-detail" aria-live="polite">
+          <p id="personRole">АРХИТЕКТОР БЕЗ ЛИЦА</p>
+          <h3 id="personName">Сатоши Накамото</h3>
+          <blockquote id="personHook">Создал систему, запустил её — и исчез, оставив проект без лидера, которого можно было бы свергнуть.</blockquote>
+          <div class="detail-row"><span>Вклад</span><p id="personGift">Соединил криптографию, реестр блоков, proof-of-work и ограниченную эмиссию.</p></div>
+          <div class="detail-row"><span>Урок</span><p id="personLesson">Анонимность создателя стала не багом, а частью мифа и децентрализации.</p></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section mechanic-section" id="mechanics">
+      <div class="section-head"><span>04</span><div><p class="kicker">Без техножаргона</p><h2>Как перевод проходит без банка</h2><p>Нажимай «Дальше»: одна операция — четыре понятных шага.</p></div></div>
+      <div class="machine">
+        <div class="machine-stage" aria-live="polite">
+          <div class="transfer-visual" id="transferVisual">
+            <div class="wallet alice"><span>А</span><small>Алиса</small></div>
+            <div class="signal"><div class="packet">₿</div><div class="signal-line"></div></div>
+            <div class="network-cloud"><i></i><i></i><i></i><i></i><b>сеть</b></div>
+            <div class="wallet bob"><span>Б</span><small>Борис</small></div>
+          </div>
+          <p class="step-counter">ШАГ <span id="stepNumber">1</span> ИЗ 4</p>
+          <h3 id="stepTitle">Алиса создаёт перевод</h3>
+          <p id="stepText">Её кошелёк формирует сообщение: «отправить сумму Борису».</p>
+          <p class="analogy" id="stepAnalogy">Аналогия: выписать чек.</p>
+        </div>
+        <div class="machine-controls">
+          <button class="button ghost" id="prevStep" type="button" disabled>← Назад</button>
+          <div class="step-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i></div>
+          <button class="button primary" id="nextStep" type="button">Дальше →</button>
+        </div>
+      </div>
+
+      <div class="concept-grid">
+        <article><span class="concept-icon">⌁</span><h3>Блокчейн</h3><p>Общая история переводов. Копии хранят многие участники, поэтому один сервер не может тихо переписать прошлое.</p></article>
+        <article><span class="concept-icon">◇</span><h3>Приватный ключ</h3><p>Секрет, который доказывает право потратить монеты. Это ближе к цифровой подписи, чем к паролю от сайта.</p></article>
+        <article><span class="concept-icon">⚒</span><h3>Майнинг</h3><p>Конкуренция за право добавить следующий блок. Работа защищает порядок транзакций и выпускает новые монеты.</p></article>
+        <article><span class="concept-icon">21M</span><h3>Дефицит</h3><p>Правила ограничивают выпуск 21 млн BTC. Именно предсказуемая редкость подпитывает метафору «цифрового золота».</p></article>
+      </div>
+    </section>
+
+    <section class="section dark-section" id="trust" data-long>
+      <div class="section-head"><span>05</span><div><p class="kicker">Главный парадокс</p><h2>Убрать банк ≠ убрать доверие</h2><p>Передвинь ползунок: где хранятся монеты, туда переезжают и риски.</p></div></div>
+      <div class="trust-lab">
+        <label for="custodyRange"><span>Сам храню ключи</span><strong id="custodyLabel">Баланс</strong><span>Доверяю сервису</span></label>
+        <input id="custodyRange" type="range" min="0" max="100" value="50">
+        <div class="risk-balance">
+          <div class="risk-side self"><b id="selfRisk">50%</b><span>Риск своей ошибки</span><small>потеря ключа, фишинг, неверный перевод</small></div>
+          <div class="balance-beam"><i id="balanceNeedle"></i></div>
+          <div class="risk-side service"><b id="serviceRisk">50%</b><span>Риск посредника</span><small>взлом, банкротство, блокировка вывода</small></div>
+        </div>
+        <p class="trust-answer" id="trustAnswer">Компромисс: часть контроля у тебя, часть — у сервиса. Удобство и независимость всегда обмениваются друг на друга.</p>
+      </div>
+    </section>
+
+    <section class="section" id="tensions" data-long>
+      <div class="section-head"><span>06</span><div><p class="kicker">Четыре напряжения книги</p><h2>Почему история Bitcoin не укладывается в «хорошо» или «плохо»</h2></div></div>
+      <div class="tension-list">
+        <article><div><b>Свобода</b><span>↔</span><b>Ответственность</b></div><p>Можно переводить без разрешения — но отменить ошибку тоже некому.</p></article>
+        <article><div><b>Прозрачность</b><span>↔</span><b>Приватность</b></div><p>Все операции публичны, личности скрыты за адресами — пока анализ не свяжет адрес с человеком.</p></article>
+        <article><div><b>Идеал</b><span>↔</span><b>Спекуляция</b></div><p>Одни строили альтернативу банкам, другие видели шанс быстро заработать. Росту помогли оба мотива.</p></article>
+        <article><div><b>Децентрализация</b><span>↔</span><b>Новые центры</b></div><p>Сеть распределена, но биржи, кошельки и заметные лидеры снова концентрировали власть и риск.</p></article>
+      </div>
+    </section>
+
+    <section class="section quiz-section" id="quiz" data-long>
+      <div class="section-head"><span>07</span><div><p class="kicker">Проверка на 60 секунд</p><h2>Ты уловил суть?</h2></div></div>
+      <div class="quiz" id="quizBox">
+        <p class="quiz-count">ВОПРОС <span id="quizCurrent">1</span>/3</p>
+        <h3 id="quizQuestion">Что именно Bitcoin пытается заменить?</h3>
+        <div class="quiz-options" id="quizOptions"></div>
+        <p class="quiz-feedback" id="quizFeedback" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="section verdict" id="verdict">
+      <div class="section-head"><span>08</span><div><p class="kicker">Что оставить в голове</p><h2>Пять мыслей после закрытия страницы</h2></div></div>
+      <ol class="takeaways">
+        <li><span>01</span><p><strong>Bitcoin — не одна технология, а договор людей</strong> считать правила сети ценными и настоящими.</p></li>
+        <li><span>02</span><p><strong>Децентрализация переносит ответственность.</strong> Свобода от посредника означает меньше страховочных сетей.</p></li>
+        <li><span>03</span><p><strong>Историю двигают не только идеалы.</strong> Любопытство, прибыль, азарт, страх и статус работали одновременно.</p></li>
+        <li><span>04</span><p><strong>Инфраструктура важнее лозунга.</strong> Биржи и кошельки сделали Bitcoin доступным — и принесли новые точки отказа.</p></li>
+        <li><span>05</span><p><strong>«Цифровое золото» — гипотеза, а не гарантия.</strong> Ограниченность предложения создаёт редкость, но ценность зависит от доверия и спроса.</p></li>
+      </ol>
+      <div class="final-card">
+        <p>Если объяснить книгу другу одной фразой:</p>
+        <blockquote>«Поппер рассказывает, как странный эксперимент анонимного программиста стал новой формой денег — благодаря людям, которые одновременно верили, рисковали, ошибались и строили».</blockquote>
+      </div>
+    </section>
+
+    <section class="section sources" id="sources" data-long>
+      <details>
+        <summary>Источники, границы и важные оговорки</summary>
+        <div class="sources-body">
+          <p>Это самостоятельная учебная выжимка, а не текст книги и не замена чтению. Она охватывает главную сюжетную дугу книги — раннюю историю Bitcoin примерно до 2014 года. Здесь нет инвестиционных рекомендаций и прогнозов цены.</p>
+          <ul>
+            <li><a href="https://www.penguin.co.uk/books/275412/digital-gold-by-popper-nathaniel/9780241180990" target="_blank" rel="noreferrer">Описание книги у Penguin</a></li>
+            <li><a href="https://bitcoin.org/bitcoin.pdf" target="_blank" rel="noreferrer">Белая книга Bitcoin, Сатоши Накамото (2008)</a></li>
+            <li><a href="https://bitcoin.org/en/faq" target="_blank" rel="noreferrer">Bitcoin.org: механика, эмиссия, майнинг и риски ключей</a></li>
+            <li><a href="https://archives.fbi.gov/archives/newyork/press-releases/2013/manhattan-u.s.-attorney-announces-seizure-of-additional-28-million-worth-of-bitcoins-belonging-to-ross-william-ulbricht-alleged-owner-and-operator-of-silk-road-website" target="_blank" rel="noreferrer">FBI: дело Silk Road и изъятие биткоинов (2013)</a></li>
+            <li><a href="https://www.justice.gov/usao-sdny/pr/russian-nationals-charged-hacking-one-cryptocurrency-exchange-and-illicitly-operating" target="_blank" rel="noreferrer">Минюст США: взлом и крах Mt. Gox</a></li>
+          </ul>
+          <p>Фразы в кавычках на этой странице — авторские формулировки выжимки, не цитаты из книги. Точная личность Сатоши не установлена; версии остаются версиями.</p>
+        </div>
+      </details>
+    </section>
+  </main>
+
+  <footer><p>Учебная выжимка · сделано для первого знакомства · <a href="#start">наверх ↑</a></p></footer>
+  <script src="app.js"></script>
+</body>
+</html>
